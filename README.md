@@ -116,4 +116,4 @@ A avaliação concentrou-se no processamento digital, na caracterização elétr
 
 ## Direitos e utilização
 
-As gravações pertencem aos respectivos titulares e seguem as licenças informadas no Xeno-canto. Nenhuma licença de código é concedida por este README; a licença do projeto deverá ser definida pelo autor.
+As gravações pertencem aos respectivos titulares e seguem as licenças informadas no Xeno-canto.
